@@ -7,22 +7,18 @@ We are a project-oriented club focusing on website development. We develop websi
 
 # Culture 
 **Communication**
-
 Open discussion is highly encouraged in the club, no matter if you are a beginner in website development or a senior with many years of working experience, we want to hear from you. Please speak up when you have a new idea or think something can be improved. There is no small ideas or stupid questions. 
 
 If you think something can be improved, or unhappy with something, communicate with your leader, your project manager or any executive members. We try our best to ensure everyone has a good experience. 
 
 **Respect**
-
 Always show respect to our people. You may work with someone who has a completely different experience or cultural background, please be polite and show respect to everyone. 
 
-## Be creative and don’t be afraid of making mistakes 
+**Be creative and don’t be afraid of making mistakes**
 Everyone makes mistakes, it is ok to not be perfect and make mistakes. If you have a creative idea, discuss it with your team members and try it. Don’t hesitate to ask for help when you make mistakes, we will be with you to solve it together. 
 
 # Projects 
-
 **Process**
-
 We use Scrum in all our projects:
 Each sprint is two weeks, from Saturday to Saturday.
 At the beginning of each sprint, we will have a one-hour sprint planning + sprint refining. 
@@ -32,13 +28,11 @@ At the end of each sprint, there is a sprint retro. Depending on the outcome of 
 All stories are managed in Trello, make sure you ask your team leader/project manager as to which Trello board you should join. 
 
 **Communication tools**
-
 Slack is a tool that most companies use, so it is also our main tool for communication, make sure you ask your team leader/project manager which channel you should join. 
 
 We may have a Facebook group for communication outside meeting time, but we highly encourage everyone to get used to Slack. 
 
 **Commitment**
-
 We will have a meeting every Saturday from 12 p.m. to 3 p.m. This time may change depending on team situations. We highly encourage everyone to come, if you can’t make sure let your leader/manager know before and finish your story on your own time. 
 
 You may need to spend some time on your own to finish the story assigned to you, if you have any problem with this, please let your leader/manager know. 
