@@ -31,44 +31,44 @@ Once you think you finish your tasks, follow the step below to merge your branch
 ### Rebase you branch based on master branch 
 On command line:
 Make sure you are currently on your own branch, for example, we are currently on branch EXAM-001/This-is-an-example-branch
-![](https://ibb.co/r6VnN58)
+![](https://i.ibb.co/d2RnxkC/1.png)
 
 Checkout to master branch
-![](https://ibb.co/n8dHtHX)
+![](https://i.ibb.co/S7YhGhk/2.png)
 
 You will see your branch changed to master as shown below 
-![](https://ibb.co/dffVjmd)
+![](https://i.ibb.co/0nn6msg/3.png)
 
 Make sure you local master branch is updated with remote branch by using git pull
-![](https://ibb.co/C0nRwFy)
+![](https://i.ibb.co/PC5qr8y/4.png)
 
 Change back to your own branch by using git checkout your_branch_name
-![](https://ibb.co/j4FxHfy)
+![](https://i.ibb.co/DKn6LW9/5.png)
 
 Rebase your branch on top of master branch 
-![](https://ibb.co/PQm8nmM)
+![](https://i.ibb.co/Vmj8Zjx/6.png)
 For more information on rebase, check https://www.freecodecamp.org/news/an-introduction-to-git-merge-and-rebase-what-they-are-and-how-to-use-them-131b863785f/
 
 We prefer rebase than merge here because we don’t want all commits on master branch to appear in your own branch. 
 Push your changes to remote branch using git push
-![](https://ibb.co/RPc7wsL)
+![](https://i.ibb.co/4MpJrXB/7.png)
 
 Sometimes the git will tell you your remote branch is diverged from your local branch due to rebase, to replace your remote branch using your local branch, use git push --force. (Make sure your local branch has all the commits you want, if you are working with someone else on the same branch, don’t use force push. )
 
 If you haven’t created a remote branch, you will see the error message as below, you can either create a remote branch using command line, or create one on github 
-![](https://ibb.co/BB5Wrb7)
-![](https://ibb.co/bLVS8mN)
+![](https://i.ibb.co/bXMw2Ty/8.png)
+![](https://i.ibb.co/Npq8HCW/9.png)
 
 ### Start a pull request
 Go to your github repo, click on Pull requests, then New pull request.
-![](https://ibb.co/Z8qM9Nd)
+![](https://i.ibb.co/2tGkJ5q/10.png)
 
 Choose your own branch to compare with the master branch, it should show all your changes. Once you see Able to merg, click Create pull request.
-![](https://ibb.co/QYTgNCt)
+![](https://i.ibb.co/SVMjndG/11.png)
 
 Write your pull request commits following the formats for commits. Write the name of people who you want them to review your pull request in the commits, as well as adding them as a reviewer.
 Then click Create pull request.
-![](https://ibb.co/jW0q4Wv)
+![](https://i.ibb.co/NmDfYm6/12.png)
 
 After at least two people approve your request, you can complete your pull request.
 Make sure **everything is running properly before complete**.
@@ -76,6 +76,6 @@ Make sure **everything is running properly before complete**.
 Choose **Squash and merge** if you don’t want your individual commits shown on master branch.git ch
 Choose **Merge pull request **if your individual commits are important and you want them to show on master branch,
 
-![](https://ibb.co/VNYkKrj)
+![](https://i.ibb.co/KGx81R0/13.png)
 That’s it! You have completed your pull request!
 
