@@ -1,5 +1,3 @@
-Welcome to the ASPA-EnrollmentForm wiki!
-
 # Who we are
 Welcome to WDCC (Website development and consulting club),  a non-profit university club. We understand the difficulty for students to apply the knowledge they learn in university to real-world industries. Therefore, two students at the University of Auckland, Will Zhang and Lucas Gao, founded this club in 2019.
 
