@@ -1,5 +1,5 @@
 ![WDCC logo](https://wdcc.co.nz/images/WDCC_logo.png)
-# ASPA Event-Registration Project
+# Event Registration Project
 
 * [Home](https://github.com/zyan225/ASPA-EnrollmentForm/wiki/)
 * [CodeIgniter-Resources](https://github.com/zyan225/ASPA-EnrollmentForm/wiki/CodeIgniter-Resources)
