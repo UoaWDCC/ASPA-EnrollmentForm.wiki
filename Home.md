@@ -4,7 +4,7 @@ Welcome to WDCC (Website development and consulting club),  a non-profit univers
 We are a project-oriented club focusing on website development. We develop websites and systems for our clients. Our projects are open to all students regardless of your previous experience. To help students improve their skills and gain more benefits from the projects, we also hold workshops. 
 
 # Culture 
-### **Communication**
+#### **Communication**
 Open discussion is highly encouraged in the club, no matter if you are a beginner in website development or a senior with many years of working experience, we want to hear from you. Please speak up when you have a new idea or think something can be improved. There is no small ideas or stupid questions. 
 
 If you think something can be improved, or unhappy with something, communicate with your leader, your project manager or any executive members. We try our best to ensure everyone has a good experience. 
