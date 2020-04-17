@@ -1,0 +1,1 @@
+This wiki and the README document contains a lot of information, please take your time and read these instructions carefully to understand this project before you begin your development.
