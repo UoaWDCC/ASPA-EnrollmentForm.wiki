@@ -6,7 +6,9 @@ xxxx-xxx/thing-you-are-going-to-do-in-this-branch
 One commit for one task
 Format:
 
+
 Summary:
+
 [xxxx-xxx] a conclusion for this commit
 
 Description:
