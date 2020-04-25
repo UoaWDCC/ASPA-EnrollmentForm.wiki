@@ -5,8 +5,9 @@ xxxx-xxx/thing-you-are-going-to-do-in-this-branch
 # Commit format:
 One commit for one task
 Format:
-
+Summary:
 [xxxx-xxx] a conclusion for this commit
+Description:
 * 	Issue: (What is the problem you were trying to solve?)
 * 	Solution: (What did you do to solve it?)
 * 	Risk: (Is your work going to have an impact on other people’s work?)
