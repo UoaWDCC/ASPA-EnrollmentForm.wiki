@@ -4,8 +4,9 @@ xxxx-xxx/thing-you-are-going-to-do-in-this-branch
 
 # Commit format:
 One commit for one task
-Format:
 
+
+Format:
 
 Summary:
 
