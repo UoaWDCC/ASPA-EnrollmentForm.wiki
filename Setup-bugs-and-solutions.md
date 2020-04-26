@@ -5,7 +5,7 @@ You could check your remote upstream by doing: `git remote -v`
 
 The command to change upstream remote is as follows:
 
-`git remoite set-url origin https://github.com/UoaWDCC/ASPA-EnrollmentForm.git (fetch)`
+`git remote set-url origin https://github.com/UoaWDCC/ASPA-EnrollmentForm.git (fetch)`
 
 ### Apache unexpected shutdown
 
