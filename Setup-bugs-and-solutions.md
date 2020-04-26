@@ -7,6 +7,6 @@ The reason of error for me was that I had moved the repo to a different director
 We have changed the owner of the repository quite a few times (from Lucas' account to Emily then to UOAWDCC's group account), meaning that the http url as the upstream will need to change.
 
 You could check your remote upstream by doing:
-'git remote -v'
+`git remote -v`
 The command to change upstream remote is as follows:
-'git remoite set-url origin https://github.com/UoaWDCC/ASPA-EnrollmentForm.git (fetch)'
+`git remoite set-url origin https://github.com/UoaWDCC/ASPA-EnrollmentForm.git (fetch)`
