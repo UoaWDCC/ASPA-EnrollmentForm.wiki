@@ -53,7 +53,7 @@ Rebase your branch on top of master branch
 ![](https://i.ibb.co/Vmj8Zjx/6.png)
 For more information on rebase, check https://www.freecodecamp.org/news/an-introduction-to-git-merge-and-rebase-what-they-are-and-how-to-use-them-131b863785f/
 
-We prefer rebase than merge here because we don’t want all commits on master branch to appear in your own branch. 
+We prefer rebase than merge here because when you open a pull request we don’t want all commits on master branch to appear in your own branch. 
 Push your changes to remote branch using git push
 ![](https://i.ibb.co/4MpJrXB/7.png)
 
