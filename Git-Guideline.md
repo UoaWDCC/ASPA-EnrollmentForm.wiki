@@ -55,6 +55,7 @@ For more information on rebase, check https://www.freecodecamp.org/news/an-intro
 
 We prefer to rebase than merge here. This is because when you open a pull request, we don’t want all the commits on master branch that are not present in your branch to be a merge commit to appear, and have all these changes in the pull request. 
 [learn more about merging vs rebasing](https://www.atlassian.com/git/tutorials/merging-vs-rebasing)
+
 Push your changes to remote branch using git push
 ![](https://i.ibb.co/4MpJrXB/7.png)
 
