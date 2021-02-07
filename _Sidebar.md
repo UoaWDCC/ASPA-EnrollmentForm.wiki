@@ -3,7 +3,7 @@
 
 * [Home](https://github.com/zyan225/ASPA-EnrollmentForm/wiki/)
 
-* [Prerequisite Software](https://github.com/UoaWDCC/ASPA-EnrollmentForm/wiki/Prerequisite-softwares-and-installations)
+* [Prerequisite software](https://github.com/UoaWDCC/ASPA-EnrollmentForm/wiki/Prerequisite-softwares-and-installations)
 
 * [Setting up the development environment](https://github.com/UoaWDCC/ASPA-EnrollmentForm/wiki/Setup-development-environment)
 
