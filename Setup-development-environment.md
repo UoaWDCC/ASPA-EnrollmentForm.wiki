@@ -1,9 +1,17 @@
 To setup the development environment, you need the following files, and these can all be found in the Google Drive folder for the ASPA project.
 
+
+### Environment Setup
+
+#### CodeIgniter initiation
+
+There will be a file named `sample_database.php` in the `application/config` folder. Make a copy of this file and rename to `database.php`. Inside the file, configure `username` and `password` fields (line `79` and `80`) to be `root` and `root` (or equivalent for your local PHP environment.
+
 ### Security Keys
 
 #### Google authentication credentials
-`credentials.json`
+
+* `credentials.json`
 This can be found in the ASPA project folder inside Google Drive.
 
 
