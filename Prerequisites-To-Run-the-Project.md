@@ -26,11 +26,11 @@ Download XAMPP for Windows: https://www.apachefriends.org/download.html
 
 ### Project Specific
 Database setup for PHP: 
-There will be a file called “sampledatabase.php” in the config folder in the git repo, copy all code into a new PHP file, name it “database.php” and config database username & password based on PHPMyAdmin in MAMP/XAMPP.
+There will be a file called `sampledatabase.php` in the config folder in the git repo, copy all code into a new PHP file, name it `database.php` and config database username & password based on PHPMyAdmin in MAMP/XAMPP.
 
 ### Install composer on windows:
 If composer is not installed on your machine, then download Composer https://getcomposer.org/download/ click on Windows installer, download Composer-Setup.exe and set it up following the instructions. Keep all default settings when running installer. 
-Then go to the terminal and cd to the root level of the project, and run “composer install”. This might take a few mins. Then you will see /vendor/ folder in your project.
+Then go to the terminal and cd to the root level of the project, and run `composer install`. This might take a few mins. Then you will see /vendor/ folder in your project.
 
 ### Getting GoogleSheets API credentials.json
 https://drive.google.com/file/d/1Jh82a1OYjC5Ot10jVzmByZ3byGlpYBnJ/view?usp=sharing
