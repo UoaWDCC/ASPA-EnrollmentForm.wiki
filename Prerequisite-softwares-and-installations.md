@@ -25,16 +25,15 @@ Check if you have access to our development dashboard by clicking this link: htt
 ### Code Editor IDE
 
 (Any of the following or your own code editor)
-Visual Studio Code: https://code.visualstudio.com/download
-Sublime text: https://www.sublimetext.com/3
-IntelliJ: https://www.jetbrains.com/idea/download/#section=windows
-Eclipse: https://www.eclipse.org/downloads/
+* Visual Studio Code: https://code.visualstudio.com/download
+* Sublime text: https://www.sublimetext.com/3
+* IntelliJ: https://www.jetbrains.com/idea/download/#section=windows
+* Eclipse: https://www.eclipse.org/downloads/
 
 ### Environment for PHP
 
-Download MAMP for Mac: https://www.mamp.info/en/downloads/
-Download XAMPP for Windows: https://www.apachefriends.org/download.html
-(Move website files into the file called htdoc after installation)
+* Download MAMP for Mac: https://www.mamp.info/en/downloads/
+* Download XAMPP for Windows: https://www.apachefriends.org/download.html
 
 
 ### Composer (PHP Dependency Manager)
