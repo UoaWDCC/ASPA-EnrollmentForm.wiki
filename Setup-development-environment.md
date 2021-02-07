@@ -1,21 +1,34 @@
 To setup the development environment, you need the following files, and these can all be found in the Google Drive folder for the ASPA project.
 
 
-### Environment Setup
+### 1) Environment Setup
+
+#### Clone this repository
+
+Navigate to where your web server is currently running (usually htdoc). Run this command `git clone https://github.com/UoaWDCC/ASPA-EnrollmentForm.git` to clone this repository.
+
+#### Install PHP Dependencies
+
+Run the command `composer install` inside the root project directory `ASPA-EnrollmentForm`.
 
 #### CodeIgniter initiation
 
-There will be a file named `sample_database.php` in the `application/config` folder. Make a copy of this file and rename to `database.php`. Inside the file, configure `username` and `password` fields (line `79` and `80`) to be `root` and `root` (or equivalent for your local PHP environment.
+There will be a file named `sample_database.php` in the `application/config` folder. Make a copy of this file and rename to `database.php`. 
 
-### Security Keys
+Inside the file, configure `username` and `password` fields (line `79` and `80`) to be `root` and `root` (or equivalent for your local PHP environment.
+
+
+### 2) Security Keys
 
 #### Google authentication credentials
 
+We use this credentials file to gain access to using the Google Sheets API and interact with reading/writing to google sheets on the Google Drive (see 3).
+
 * `credentials.json`
-This can be found in the ASPA project folder inside Google Drive.
+This can be found in the ASPA project folder inside Google Drive. Download and move this file into the root project directory.
 
 
-### ASPA Development "Database"
+### 3) ASPA Development "Database"
 
 To maintain compatibility with ASPA's current membership spreadsheet (and simplify development), we use Google Sheets as a data store and control panel.
 
