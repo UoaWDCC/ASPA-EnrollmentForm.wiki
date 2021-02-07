@@ -1,7 +1,9 @@
 This document will list all the tools you need to develop with this project, including collaboration software.
 
-### Git: (For both Windows and Mac ) 
+### Git: (For both Windows and Mac)
+
 Download git from https://git-scm.com/downloads
+
 Download git user interface from https://git-fork.com/ (The GUI for Git, if you are professional with Git command or you already have other GUI in your computer you don’t have to download this one)
 
 ### Slack:
