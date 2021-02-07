@@ -35,6 +35,8 @@ Check if you have access to our development dashboard by clicking this link: htt
 * Download MAMP for Mac: https://www.mamp.info/en/downloads/
 * Download XAMPP for Windows: https://www.apachefriends.org/download.html
 
+Note that downloading either of these will automatically download the _latest_ PHP version to your local machine as well.
+ 
 
 ### Composer (PHP Dependency Manager)
 
