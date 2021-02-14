@@ -22,7 +22,7 @@ There will be four types of users that ASPA execs will need to take care of at t
 
 ### Registered Online - Cash
 * They will have an email that looks like this
-![Cash email](https://ibb.co/y4TfXPD)
+<br /><img src="https://i.ibb.co/QDBbfQZ/cashemail.png" height="250"><br />
 * They may also have a screenshot from the web app which looks like this
 <br /><img src="https://i.ibb.co/Yjg2z6B/banktransfer.png" height="250"><br />
 * ASPA execs will need to take their payments and highlight them as green on the event registration spreadsheet
