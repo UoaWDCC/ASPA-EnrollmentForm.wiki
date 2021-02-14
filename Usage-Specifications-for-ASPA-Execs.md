@@ -24,19 +24,19 @@ There will be four types of users that ASPA execs will need to take care of at t
 * They will have an email that looks like this
 ![Cash email](https://ibb.co/y4TfXPD)
 * They may also have a screenshot from the web app which looks like this
-![Paid Offline](https://user-images.githubusercontent.com/48196609/107866688-3b312580-6ed8-11eb-9c22-e2f6e7543c90.png)
+<br /><img src="https://i.ibb.co/Yjg2z6B/banktransfer.png" height="250"><br />
 * ASPA execs will need to take their payments and highlight them as green on the event registration spreadsheet
 
 ### Registered Online - Bank Transfer
 * They will have an email that looks like this
 ![Bank Transfer Email](https://ibb.co/3hK1Dwm)
 * They may also have a screenshot from the web app which looks like this
-![Paid Offline](https://user-images.githubusercontent.com/48196609/107866688-3b312580-6ed8-11eb-9c22-e2f6e7543c90.png?s=200)
+<br /><img src="https://user-images.githubusercontent.com/48196609/107866688-3b312580-6ed8-11eb-9c22-e2f6e7543c90.png" height="250"><br />
 * ASPA execs will need to check their bank transfer screenshot and highlight them as green on the event registration spreadsheet
 
 ### Registered Online - Online Payment (Alipay, Wechatpay, Stripe, PoliPay)
 * They will have an email that looks like this
-![Paid Online Email](https://i.ibb.co/NN5LB3m/online-email.png | height=100)
+<br /><img src="https://i.ibb.co/NN5LB3m/online-email.png" height="250"><br />
 * They may also have a screenshot from the web app which looks like this
-<img src="https://i.ibb.co/KFjzDhm/paid-online.png" height="250"><br />
+<br /><img src="https://i.ibb.co/KFjzDhm/paid-online.png" height="250"><br />
 * Watch out for the green ticks, if they have this, it will mean that they have paid online already and they are good to go.
