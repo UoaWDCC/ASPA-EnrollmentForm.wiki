@@ -31,7 +31,7 @@ There will be four types of users that ASPA execs will need to take care of at t
 * They will have an email that looks like this
 ![Bank Transfer Email](https://ibb.co/3hK1Dwm)
 * They may also have a screenshot from the web app which looks like this
-![Paid Offline](https://user-images.githubusercontent.com/48196609/107866688-3b312580-6ed8-11eb-9c22-e2f6e7543c90.png?v=4&s=200)
+![Paid Offline](https://user-images.githubusercontent.com/48196609/107866688-3b312580-6ed8-11eb-9c22-e2f6e7543c90.png?s=200)
 * ASPA execs will need to check their bank transfer screenshot and highlight them as green on the event registration spreadsheet
 
 ### Registered Online - Online Payment (Alipay, Wechatpay, Stripe, PoliPay)
