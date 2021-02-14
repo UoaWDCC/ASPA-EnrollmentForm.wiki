@@ -24,7 +24,7 @@ There will be four types of users that ASPA execs will need to take care of at t
 * They will have an email that looks like this
 <br /><img src="https://i.ibb.co/QDBbfQZ/cashemail.png" height="250"><br />
 * They may also have a screenshot from the web app which looks like this
-<br /><img src="https://i.ibb.co/Yjg2z6B/banktransfer.png" height="250"><br />
+<br /><img src="https://user-images.githubusercontent.com/48196609/107866688-3b312580-6ed8-11eb-9c22-e2f6e7543c90.png" height="250"><br />
 * ASPA execs will need to take their payments and highlight them as green on the event registration spreadsheet
 
 ### Registered Online - Bank Transfer
