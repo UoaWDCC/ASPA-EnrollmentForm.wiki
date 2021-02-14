@@ -15,3 +15,28 @@ To maintain compatibility with ASPA's current membership spreadsheet (and simpli
 * The link to this spreadsheet is: https://docs.google.com/spreadsheets/d/1NJ3gFsf1qP_-5NF2XyistqUzkug99S656I30oa8-iLU
 * Each new event will be created as a separate sheet with the sheet name set in the spreadsheet. Read the descriptions of the different values/controls to find out what they do.
 * Currently ASPA will have to use this specific spreadsheet for the registrations while following the template.
+
+## At the event
+
+There will be four types of users that ASPA execs will need to take care of at the event:
+
+### Registered Online - Cash
+* They will have an email that looks like this
+![Cash email](https://ibb.co/y4TfXPD)
+* They may also have a screenshot from the web app which looks like this
+![Paid Offline](https://ibb.co/qJMncfK)
+* ASPA execs will need to take their payments and highlight them as green on the event registration spreadsheet
+
+### Registered Online - Bank Transfer
+* They will have an email that looks like this
+![Bank Transfer Email](https://ibb.co/3hK1Dwm)
+* They may also have a screenshot from the web app which looks like this
+![Paid Offline](https://ibb.co/qJMncfK)
+* ASPA execs will need to check their bank transfer screenshot and highlight them as green on the event registration spreadsheet
+
+### Registered Online - Online Payment (Alipay, Wechatpay, Stripe, PoliPay)
+* They will have an email that looks like this
+![Paid Online Email](https://ibb.co/rpYZrtc)
+* They may also have a screenshot from the web app which looks like this
+![Paid online](https://ibb.co/ZW61SXN)
+* Watch out for the green ticks, if they have this, it will mean that they have paid online already and they are good to go.
