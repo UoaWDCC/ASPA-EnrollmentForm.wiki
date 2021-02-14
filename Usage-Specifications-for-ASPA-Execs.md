@@ -31,8 +31,6 @@ There will be four types of users that ASPA execs will need to take care of at t
 * ASPA execs will need to check their bank transfer screenshot and highlight them as green on the event registration spreadsheet
 
 ### Registered Online - Online Payment (Alipay, Wechatpay, Stripe, PoliPay)
-* They will have an email that looks like this
-<br /><img src="https://i.ibb.co/NN5LB3m/online-email.png" height="250"><br />
-* They may also have a screenshot from the web app which looks like this
-<br /><img src="https://i.ibb.co/KFjzDhm/paid-online.png" height="250"><br />
+* They will receive an email and may have a screenshot from the app which looks like the screenshot below
+<br /><img src="https://i.ibb.co/NN5LB3m/online-email.png" height="250">&emsp;<img src="https://i.ibb.co/KFjzDhm/paid-online.png" height="250"><br />
 * Watch out for the green ticks, if they have this, it will mean that they have paid online already and they are good to go.
