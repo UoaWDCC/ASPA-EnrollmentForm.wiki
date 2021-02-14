@@ -38,5 +38,5 @@ There will be four types of users that ASPA execs will need to take care of at t
 * They will have an email that looks like this
 ![Paid Online Email](https://i.ibb.co/NN5LB3m/online-email.png | height=100)
 * They may also have a screenshot from the web app which looks like this
-![Paid online](https://i.ibb.co/KFjzDhm/paid-online.png)
+<img src="https://i.ibb.co/KFjzDhm/paid-online.png" height="100">
 * Watch out for the green ticks, if they have this, it will mean that they have paid online already and they are good to go.
