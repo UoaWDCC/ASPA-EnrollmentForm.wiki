@@ -21,10 +21,8 @@ To maintain compatibility with ASPA's current membership spreadsheet (and simpli
 There will be four types of users that ASPA execs will need to take care of at the event:
 
 ### Registered Online - Cash
-* They will have an email that looks like this
-<br /><img src="https://i.ibb.co/QDBbfQZ/cashemail.png" height="250"><br />
-* They may also have a screenshot from the web app which looks like this
-<br /><img src="https://user-images.githubusercontent.com/48196609/107866688-3b312580-6ed8-11eb-9c22-e2f6e7543c90.png" height="250"><br />
+* They will receive an email and may have a screenshot from the app which looks like the screenshot below
+<br /><img src="https://i.ibb.co/QDBbfQZ/cashemail.png" height="250">&emsp;<img src="https://user-images.githubusercontent.com/48196609/107866688-3b312580-6ed8-11eb-9c22-e2f6e7543c90.png" height="250"><br />
 * ASPA execs will need to take their payments and highlight them as green on the event registration spreadsheet
 
 ### Registered Online - Bank Transfer
