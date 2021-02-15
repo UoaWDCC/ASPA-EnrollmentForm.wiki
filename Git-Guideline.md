@@ -4,6 +4,7 @@ xxxx-xxx/thing-you-are-going-to-do-in-this-branch
 
 # Commit format:
 You can follow your preferred way of making commits, as long as it is meaningful.
+
 Follow the article below for commit messages:
 https://chris.beams.io/posts/git-commit/#imperative
 
