@@ -1,9 +1,14 @@
 # Users Manual
-## Usage Instructions
-1. asdf
-2. asdf
-3. asdf
-4. asdf
+## Usage Instructions for a new event
+1. Make sure you have given the ASPA Membership Spreadsheet generated from Google Forms to the Project Manager of this App.
+2. Go to the [Event Management Spread Sheet](https://docs.google.com/spreadsheets/d/1NJ3gFsf1qP_-5NF2XyistqUzkug99S656I30oa8-iLU), treat this as an event management console, it will be referred to as the Event Management Spreadsheet from here onwards.
+3. On the bottom of the Event Management Spreadsheet you will find a sheet named `CurrentEventDetails` and a sheet named EventTemplate, click on both to see what they look like.
+4. On the bottom where you can choose sheets, click on the arrow next to the EventTemplate sheet and press on Duplicate. You will see a new sheet with the name "Copy of EventTemplate". Change the name of this to your new event name.
+5. On the bottom where you can choose sheets, click on CurrentEventDetails. Here you will find all the event details that you should change. Read the guidelines in column D then update column C with the new event details. Make sure not to change the structure of this spreadsheet.
+6. Make sure row 11 form_enabled is TRUE. You can toggle this off when the event is finished.
+7. Go to HTTP://aspa.wdcc.co.nz, all information should be updated automatically in the app.
+8. Now you are ready to go! Send away the web URL HTTP://aspa.wdcc.co.nz and best of luck with the event!.
+
 
 ## Data Storage - Spreadsheets
 
