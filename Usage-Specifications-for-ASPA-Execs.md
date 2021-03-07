@@ -1,5 +1,5 @@
 # Users Manual
-## Usage Instructions for a new event
+## Usage Instructions for a New Event
 1. Make sure you have given the ASPA Membership Spreadsheet generated from Google Forms to the Project Manager of this App.
 2. Go to the [Event Management Spread Sheet](https://docs.google.com/spreadsheets/d/1NJ3gFsf1qP_-5NF2XyistqUzkug99S656I30oa8-iLU), treat this as an event management console, it will be referred to as the Event Management Spreadsheet from here onwards.
 3. On the bottom of the Event Management Spreadsheet you will find a sheet named `CurrentEventDetails` and a sheet named EventTemplate, click on both to see what they look like.
