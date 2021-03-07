@@ -9,6 +9,8 @@
 7. Go to HTTP://aspa.wdcc.co.nz, all information should be updated automatically in the app.
 8. Now you are ready to go! Send away the web URL HTTP://aspa.wdcc.co.nz and best of luck with the event!.
 
+## Payment Information
+To start off, WDCC will deal with the Stripe payments and transfer the full amount after an event finishes, while ASPA can handle all the cash and bank transfer payments. After 2 successful events using this app, ASPA should make a dedicated Stripe account to handle these payments. Our project manager will reach out for this to make the process as smooth as possible.
 
 ## Data Storage - Spreadsheets
 
