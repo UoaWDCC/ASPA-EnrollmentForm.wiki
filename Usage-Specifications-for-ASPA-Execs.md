@@ -1,4 +1,10 @@
 # Users Manual
+## Usage Instructions
+1. asdf
+2. asdf
+3. asdf
+4. asdf
+
 ## Data Storage - Spreadsheets
 
 To maintain compatibility with ASPA's current membership spreadsheet (and simplify development), we use Google Sheets as a data store and control panel.
