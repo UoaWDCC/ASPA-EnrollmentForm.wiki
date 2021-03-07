@@ -18,6 +18,7 @@ To maintain compatibility with ASPA's current membership spreadsheet (and simpli
 
 ### Membership Spreadsheet
 
+* Assuming that ASPA uses a new Google Form every year to get students to sign up, this means that there will be a spreadsheet linked to this Google Form usually. We will call this spreadsheet `Membership Spread`.
 * `Membership Spread` this document lists out all the registered members in the ASPA database (either those who signed up with ASPA). 
 * This `Membership Spread` needs to be shared with the email address `wdcc-aspa@aspa-270401.iam.gserviceaccount.com` for the system to gain access to it, and WDCC needs to tweak the configuration to point to this new membership spreadsheet.
 * This spreadsheet should strictly follow that members who have paid their ASPA membership fee will be highlighted in green, and **only** those members that are highlighted are able to proceed to registering/paying for an ASPA event. The system currently checks for any highlighting, so other highlighted colors counts as paid members too.
