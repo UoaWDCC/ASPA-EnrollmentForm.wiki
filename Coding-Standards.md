@@ -4,7 +4,7 @@ Refer to this if you have any specific doubts of coding standards (with referenc
 
 ### Code snippet examples:
 
-File names (PascalCasing)
+File names (PascalCase with underscores to separate MVC typing)
 
 ```
 Utils.php
@@ -17,6 +17,7 @@ GoogleSheets_Model.php
 * Classes (PascalCase and ideally matching the file name)
 * Functions (camelCase)
 * Variables (camelCase)
+* Constants (UPPER_CASE)
 
 NOTE: We will reserve underscores in PHP functions to system functions (like `mb_char(...)`)
 
