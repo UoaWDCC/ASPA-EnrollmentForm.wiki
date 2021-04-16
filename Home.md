@@ -21,7 +21,7 @@ We use Scrum in all our projects:
 At the beginning of each sprint, we will have a one-hour sprint planning + sprint refining.
 At the end of each sprint, there is a sprint retro. Depending on the outcome of this sprint, there may be a development demo and we will invite our clients to come as well. There may also be a sprint review for the project manager to have a look at the team progress. 
 
-All stories are managed in Jira (Atlassian). Our Atlassian domain is [wdcc-aspa.atlassian.com](wdcc-aspa.atlassian.com).
+All stories are managed in Jira (Atlassian). Our Atlassian domain is [wdcc-aspa.atlassian.net](wdcc-aspa.atlassian.net).
 
 ### **Communication tools**
 Slack is a tool that most companies use, so it is also our main tool for communication, make sure you ask your team leader/project manager which channel you should join. 
