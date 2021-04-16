@@ -16,27 +16,22 @@ Download Slack from: https://slack.com/intl/en-nz/downloads
 
 ### Task management
 
-**Trello** is used as a task management tool with an agile workflow. 
+**Jira** is used as a task management tool with an agile workflow. 
 
-You can use Trello directly from a browser window, or you can download it here: https://trello.com/en/platforms.
+You can use Jira directly from a browser window.
 
-Check if you have access to our development dashboard by clicking this link: https://trello.com/b/KHBltJep or set up permissions with your project lead.
 
 ### Code Editor IDE
 
 (Any of the following or your own code editor)
+* PhpStorm (highly recommended): https://www.jetbrains.com/phpstorm/
 * Visual Studio Code: https://code.visualstudio.com/download
-* Sublime text: https://www.sublimetext.com/3
-* IntelliJ: https://www.jetbrains.com/idea/download/#section=windows
-* Eclipse: https://www.eclipse.org/downloads/
 
 ### Environment for PHP
 
-* Download MAMP for Mac: https://www.mamp.info/en/downloads/
-* Download XAMPP for Windows: https://www.apachefriends.org/download.html
+**Docker** is used to host a virtual environment with all options preconfigured.
 
-Note that downloading either of these will automatically download the _latest_ PHP version to your local machine as well.
- 
+Install docker here: https://docs.docker.com/get-docker/
 
 ### Composer (PHP Dependency Manager)
 
