@@ -31,10 +31,10 @@ Slack is a tool that most companies use, so it is also our main tool for communi
 We may have a Facebook group for communication outside meeting time, but we highly encourage everyone to get used to Slack. 
 
 ### **Commitment**
-We will have a meeting every Saturday from 12 p.m. to 3 p.m. This time may change depending on team situations. We highly encourage everyone to come, if you can’t make sure let your leader/manager know before and finish your story on your own time. 
+We will have a team meeting every week (time to be arranged). We highly encourage everyone to come, if you can’t make sure let your leader/manager know before and finish your story on your own time. 
 
-You may need to spend some time on your own to finish the story assigned to you, if you have any problem with this, please let your leader/manager know. 
+You may need to spend some time on your own to finish the story assigned to you, if you have any problems with this, please let your leader/manager know. 
 
-If you think you don’t have enough time to finish your story, let your leader/manager know and please give us some time to find someone else to take your story before leaving the team. We understand that everyone can be super busy sometimes, but please let us know at least three days before leaving. 
+If you think you don’t have enough time to finish your story, let your leader/manager know and please give us some time to find someone else to take your story. We understand that everyone can be super busy sometimes, but please let us know at least three days before the next team meeting.
 
 
