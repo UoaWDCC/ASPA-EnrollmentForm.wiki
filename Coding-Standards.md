@@ -4,7 +4,8 @@ Refer to this if you have any specific doubts of coding standards (with referenc
 
 ### Code snippet examples:
 
-File names (PascalCase with underscores to separate MVC typing)
+* **File names** - PascalCase with underscores to separate MVC typing.<br>
+An exception for this is controllers, as these double as direct routes (i.e. `Blog.php` controller class will map to `example.com/blog`)
 
 ```
 Utils.php
@@ -14,10 +15,10 @@ EnrollmentForm.php
 GoogleSheets_Model.php
 ```
 
-* Classes (PascalCase and ideally matching the file name)
-* Functions (camelCase)
-* Variables (camelCase)
-* Constants (UPPER_CASE)
+* **Classes** - PascalCase with underscores to separate MVC typing (and matching file name, one class per file)
+* **Functions** - camelCase
+* **Variables** - camelCase
+* **Constants** - UPPER_CASE
 
 NOTE: We will reserve underscores in PHP functions to system functions (like `mb_char(...)`)
 
