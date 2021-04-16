@@ -18,12 +18,10 @@ Everyone makes mistakes, it is ok to not be perfect and make mistakes. If you ha
 # Projects 
 ### **Process**
 We use Scrum in all our projects:
-Each sprint is two weeks, from Saturday to Saturday.
-At the beginning of each sprint, we will have a one-hour sprint planning + sprint refining. 
-There is a standup meeting every hour. 
+At the beginning of each sprint, we will have a one-hour sprint planning + sprint refining.
 At the end of each sprint, there is a sprint retro. Depending on the outcome of this sprint, there may be a development demo and we will invite our clients to come as well. There may also be a sprint review for the project manager to have a look at the team progress. 
 
-All stories are managed in Trello, make sure you ask your team leader/project manager as to which Trello board you should join. 
+All stories are managed in Jira (Atlassian).
 
 ### **Communication tools**
 Slack is a tool that most companies use, so it is also our main tool for communication, make sure you ask your team leader/project manager which channel you should join. 
