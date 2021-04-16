@@ -21,12 +21,14 @@ We use Scrum in all our projects:
 At the beginning of each sprint, we will have a one-hour sprint planning + sprint refining.
 At the end of each sprint, there is a sprint retro. Depending on the outcome of this sprint, there may be a development demo and we will invite our clients to come as well. There may also be a sprint review for the project manager to have a look at the team progress. 
 
-All stories are managed in Jira (Atlassian).
+All stories are managed in Jira (Atlassian). Our Atlassian domain is [wdcc-aspa.atlassian.com](wdcc-aspa.atlassian.com).
 
 ### **Communication tools**
 Slack is a tool that most companies use, so it is also our main tool for communication, make sure you ask your team leader/project manager which channel you should join. 
 
-We may have a Facebook group for communication outside meeting time, but we highly encourage everyone to get used to Slack. 
+Our channel is hosted at [wdcc-uoa.slack.com](wdcc-uoa.slack.com).
+
+We also use a Facebook group to provide inter-project updates around how all WDCC backed projects are progressing, sharing milestones and successes within the wider community. It is also here that personnel updates (i.e. new project members wanted in different teams) are advertised. Contact the WDCC team to be apart of this community.
 
 ### **Commitment**
 We will have a team meeting every week (time to be arranged). We highly encourage everyone to come, if you can’t make sure let your leader/manager know before and finish your story on your own time. 
