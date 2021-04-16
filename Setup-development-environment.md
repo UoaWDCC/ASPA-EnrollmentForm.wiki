@@ -9,14 +9,9 @@ Navigate to where your web server is currently running (usually htdoc). Run this
 
 #### Install PHP Dependencies
 
+_NOTE: This step requires **Composer** to be installed._
+
 Run the command `composer install` inside the root project directory `ASPA-EnrollmentForm`.
-
-#### CodeIgniter initiation
-
-There will be a file named `sample_database.php` in the `application/config` folder. Make a copy of this file and rename to `database.php`. 
-
-Inside the file, configure `username` and `password` fields (line `79` and `80`) to be `root` and `root` (or equivalent for your local PHP environment.
-
 
 ### 2) Security Keys
 
@@ -24,20 +19,30 @@ Inside the file, configure `username` and `password` fields (line `79` and `80`)
 
 We use this credentials file to gain access to using the Google Sheets API and interact with reading/writing to google sheets on the Google Drive (see 3).
 
-* `credentials.json`
-This can be found in the ASPA project folder inside Google Drive. Download and move this file into the root project directory.
+* `google_credentials.json`
+Get the `google_credentials.json` from your project manager. This needs to be put inside the folder named `private_keys` (under the root directory).
 
 
-### 3) ASPA Development "Database"
+### 3) Running the development environment
 
-To maintain compatibility with ASPA's current membership spreadsheet (and simplify development), we use Google Sheets as a data store and control panel.
+#### Run the Docker environment
+
+_NOTE: This step requires **Docker** to be installed._
+
+1. Run `docker compose up -d`
+2. At the root directory run `start.sh`
+4. Go to `localhost` for the application and `localhost:8081` for PHPMyadmin
+
+### 4) ASPA Development "Database"
+
+Get access to the google spreadsheets that the development environment has access to (DEV Membership Spreadsheet and DEV Registration Spreadsheet).
 
 #### Membership Spreadsheet
 
-* `Membership Spread` 
-this document lists out all the registered members in the ASPA database (either those who signed up with ASPA). The members who have paid their ASPA membership fee will be highlighted in green, and only those members highlighted in green are able to proceed to registering/paying for an ASPA event.
+* `DEV Membership Spreadsheet` 
+This document lists out all the registered members in the ASPA database (either those who signed up with ASPA). The members who have paid their ASPA membership fee will be highlighted in green, and only those members highlighted in green are able to proceed to registering/paying for an ASPA event.
 
 #### Event Registration Sheet
 
-* `Event Registration Sheet`
-this document lists out controls for the current event displayed on the website on the `CurrentEventDetails` sheet. Each new event will be created as a separate sheet with the sheet name set in the spreadsheet. Read the descriptions of the different values/controls to find out what they do.
+* `DEV Registration Spreadsheet`
+This document lists out controls for the current event displayed on the website on the `CurrentEventDetails` sheet. Each new event will be created as a separate sheet with the sheet name set in the spreadsheet. Read the descriptions of the different values/controls to find out what they do.
