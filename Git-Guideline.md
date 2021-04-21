@@ -1,6 +1,8 @@
 # Git:
 Creating your own branch when working, the title of branch follow the format:
-xxxx-xxx/thing-you-are-going-to-do-in-this-branch
+ASPA-##/thing-you-are-going-to-do-in-this-branch
+
+e.g. ASPA-13/short-task-summary
 
 # Commit format:
 You can follow your preferred way of making commits, as long as it is meaningful.
@@ -8,15 +10,17 @@ You can follow your preferred way of making commits, as long as it is meaningful
 Follow the article below for commit messages:
 https://chris.beams.io/posts/git-commit/#imperative
 
-## Useful git function:
-To make a commit: git commit 
-To create a new local branch when you already have a corresponding remote branch: git checkout branch-name
-To create a new local branch when you didn’t have a corresponding remote branch: 
-git branch branch-name
-To rename your local branch, checkout to the branch you want to change the name first:
-git branch -m new-name
+## Useful git functions (for CLI):
 
-If you want to use GUI, try https://git-fork.com/, a really useful git GUI that can help you explore more git functionalities. 
+Add files to commit: `git add <file_name>` or `git add .` to add all changed files
+
+To make a commit: `git commit`
+
+To create a new local branch when you already have a corresponding remote branch: `git checkout branch-name`
+
+To create a new local branch when you didn’t have a corresponding remote branch: `git checkout -b branch-name`
+
+If you want to use GUI, try https://www.sourcetreeapp.com/, a really useful git GUI that can help you explore more git functionalities. 
 
 For more information on git, refer to [link](https://docs.microsoft.com/en-us/azure/devops/repos/git/git-branching-guidance?view=azure-devops&fbclid=IwAR245EdPFai9ag7JWC3PcGhfAIHF8zkhD9pAB0hBI7wqlyc6NZNvNBrr4w4#:~:text=Use%20feature%20branches%20for%20your%20work&text=These%20branches%20are%20also%20known,have%20their%20own%20feature%20branch)
 
@@ -26,23 +30,30 @@ For more information on git, refer to [link](https://docs.microsoft.com/en-us/az
 Once you think you finish your tasks, follow the step below to merge your branch into master branch. 
 
 ### Rebase you branch based on master branch 
+
 On command line:
+
 Make sure you are currently on your own branch, for example, we are currently on branch EXAM-001/This-is-an-example-branch
 ![](https://i.ibb.co/d2RnxkC/1.png)
 
 Checkout to master branch
+
 ![](https://i.ibb.co/S7YhGhk/2.png)
 
 You will see your branch changed to master as shown below 
+
 ![](https://i.ibb.co/0nn6msg/3.png)
 
 Make sure you local master branch is updated with remote branch by using git pull
+
 ![](https://i.ibb.co/PC5qr8y/4.png)
 
 Change back to your own branch by using git checkout your_branch_name
+
 ![](https://i.ibb.co/DKn6LW9/5.png)
 
 Rebase your branch on top of master branch 
+
 ![](https://i.ibb.co/Vmj8Zjx/6.png)
 For more information on rebase, check https://www.freecodecamp.org/news/an-introduction-to-git-merge-and-rebase-what-they-are-and-how-to-use-them-131b863785f/
 
@@ -50,6 +61,7 @@ We prefer to rebase than merge here. This is because when you open a pull reques
 [learn more about merging vs rebasing](https://www.atlassian.com/git/tutorials/merging-vs-rebasing)
 
 Push your changes to remote branch using git push
+
 ![](https://i.ibb.co/4MpJrXB/7.png)
 
 Sometimes the git will tell you your remote branch is diverged from your local branch due to rebase, to replace your remote branch using your local branch, use git push --force. (Make sure your local branch has all the commits you want, if you are working with someone else on the same branch, don’t use force push. )
