@@ -15,6 +15,8 @@ The current credentials needed are:
 - `google_credentials.json` – access to google services
 - `auth_props.json` – this will contain all other passkeys we need to run our application
 
+These can both be found under the Google Drive folder, "Private keys (for dev)" under 2021.
+
 
 ### 3) Running the development environment
 
