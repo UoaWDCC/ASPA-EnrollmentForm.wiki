@@ -7,20 +7,13 @@ To setup the development environment, you need the following files, and these ca
 
 Navigate to where your web server is currently running (usually htdoc). Run this command `git clone https://github.com/UoaWDCC/ASPA-EnrollmentForm.git` to clone this repository.
 
-#### Install PHP Dependencies
-
-_NOTE: This step requires **Composer** to be installed._
-
-Run the command `composer install` inside the root project directory `ASPA-EnrollmentForm`.
-
 ### 2) Security Keys
 
-#### Google authentication credentials
+All credentials should be placed inside the folder `private_keys` under the root directory.
 
-We use this credentials file to gain access to using the Google Sheets API and interact with reading/writing to google sheets on the Google Drive (see 3).
-
-* `google_credentials.json`
-Get the `google_credentials.json` from your project manager. This needs to be put inside the folder named `private_keys` (under the root directory).
+The current credentials needed are:
+- `google_credentials.json` – access to google services
+- `auth_props.json` – this will contain all other passkeys we need to run our application
 
 
 ### 3) Running the development environment
@@ -29,9 +22,9 @@ Get the `google_credentials.json` from your project manager. This needs to be pu
 
 _NOTE: This step requires **Docker** to be installed._
 
-1. Run `docker compose up -d`
-2. At the root directory run `start.sh`
-4. Go to `localhost` for the application and `localhost:8081` for PHPMyadmin
+1. Run `docker-compose up` in one powershell/terminal window.
+2. Run `start.sh` executable – this will install all dependencies and could take a _very_ long time to completely install the first time.
+3. Go to `localhost` for the application and `localhost:8081` for PHPMyadmin
 
 ### 4) ASPA Development "Database"
 
